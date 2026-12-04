@@ -35,7 +35,7 @@ Which was the slowest?
 Bubble Sort was the slowest Algorithm by a large margin.
 
 Explain why based on Big-O complexity
-Though all three algorithms have the same Big-O complexity, each algorithm has a different method on sorting elements. Insertion Sort was the fastest because it placed the element all the way to the correct position which behind the number that it is not greater than. Selection Sort was the second fastest because it swaps elements that aren't necessarily next to each other. Bubble Sort was the slowest because it repeatedly compares and swaps every single element next to each other.
+Though all three algorithms have the same Big-O complexity, each algorithm has a different method on sorting elements. Insertion Sort was the fastest because it placed the element all the way to the correct position which is behind the number that it is not greater than. Selection Sort was the second fastest because it swaps elements that aren't necessarily next to each other. Bubble Sort was the slowest because it repeatedly compares and swaps every single element next to each other.
 
 Time complexity of each algorithm.
 Bubble Sort: Compares close elements and swaps them when they are in the wrong number order.
